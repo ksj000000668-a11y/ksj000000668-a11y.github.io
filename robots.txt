@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ksj000000668-a11y.github.io/daebongjok/sitemap.xml
